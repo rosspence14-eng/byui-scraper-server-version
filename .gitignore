@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+surplus_state.json
+surplus_changes.json
+.venv/
+venv/
+env/
+*.env
+.DS_Store

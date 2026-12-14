@@ -1,0 +1,17 @@
+[Unit]
+Description=BYUI Surplus mobile app and scraper
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=surplus
+Group=surplus
+WorkingDirectory=/opt/byui-surplus
+EnvironmentFile=-/etc/byui-surplus.env
+ExecStart=/opt/byui-surplus/.venv/bin/python /opt/byui-surplus/byui_surplus_server.py
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
